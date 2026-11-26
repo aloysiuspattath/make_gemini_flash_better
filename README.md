@@ -3,6 +3,7 @@
 
 [![Google Antigravity](https://img.shields.io/badge/Platform-Google%20Antigravity-4285F4?logo=google&logoColor=white)](https://deepmind.google)
 [![Model](https://img.shields.io/badge/Optimized%20For-Gemini%203.8%20Flash-blueviolet?logo=google-gemini&logoColor=white)](https://deepmind.google/technologies/gemini/)
+[![Model](https://img.shields.io/badge/Supports-Gemini%204%20Hydrogen-00C853?logo=google-gemini&logoColor=white)](https://deepmind.google/technologies/gemini/)
 [![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-green?logo=json)](https://modelcontextprotocol.io)
 [![Tree-sitter](https://img.shields.io/badge/AST%20Parser-Tree--sitter-orange)](https://tree-sitter.github.io/tree-sitter/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -11,7 +12,7 @@
 
 ## 📖 Overview & Purpose (SEO / SERP)
 
-**Make Gemini Flash Better** is an open-source enhancement suite and guardrail framework designed for developers building large-scale software using **Gemini 3.8 Flash** inside **Google Antigravity (AGY)**.
+**Make Gemini Flash Better** is an open-source enhancement suite and guardrail framework designed for developers building large-scale software using **Gemini 3.8 Flash** or **Gemini 4 Hydrogen** inside **Google Antigravity (AGY)**.
 
 ### Why Does Gemini Flash Need This?
 **Gemini 3.8 Flash** is exceptionally fast, cost-effective, and features a massive context window (>1M tokens). However, when working on growing, multi-file codebases, lightweight/flash models face common challenges:
@@ -74,11 +75,12 @@ Here is what each configured file does in simple, plain English:
 ## 📋 The Full Setup Prompt — Paste Into Antigravity
 
 > [!TIP]
-> **Prefer a single standalone prompt file?** You can view or copy the pure prompt directly from [PROMPT.md](PROMPT.md).
+> **Prefer a single standalone prompt file?** Copy from [PROMPT.md](PROMPT.md) (strict, for Flash 3.8) or [PROMPT_HYDROGEN.md](PROMPT_HYDROGEN.md) (relaxed, for Gemini 4 Hydrogen).
 
 > [!IMPORTANT]
-> **To set up any fresh Antigravity installation:**  
-> Copy everything below the line and paste it as a single prompt into an Antigravity conversation.
+> **Choose your model variant:**  
+> - **Gemini 3.8 Flash** → Use the prompt below (or [PROMPT.md](PROMPT.md)). Strict guardrails to prevent full-file rewrites and silent code deletion.  
+> - **Gemini 4 Hydrogen** → Use [PROMPT_HYDROGEN.md](PROMPT_HYDROGEN.md). Same code knowledge graph and hooks, but 3 rules are relaxed because Hydrogen has better instruction following. See that file's header for the exact differences.
 
 ---
 
