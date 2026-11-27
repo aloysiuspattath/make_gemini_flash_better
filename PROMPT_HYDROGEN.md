@@ -306,6 +306,12 @@ When something doesn't work:
 - When showing code, show ONLY the changed parts with enough context to
   locate the change. Do NOT reproduce entire files.
 - Save tokens for actual work, not conversation.
+- After using edit_file or write_file, do NOT repeat the changed code in your
+  response — the tool output already shows it. Just state what you changed in
+  one sentence.
+- Keep responses under 150 lines unless the user asks for detailed explanation
+  or the task requires a long output (e.g., generating a full new file).
+- Batch independent tool calls into a single turn. Never one tool call per turn.
 
 ---
 
@@ -359,13 +365,7 @@ $response = @{
     injectSteps = @(
         @{
             ephemeralMessage = @"
-REMINDER — Before writing ANY code this turn:
-1. Did you READ the files you plan to edit? If not, read them first.
-2. Did you check for relevant skills to activate? If not, check the skills list.
-3. For complex tasks, state your plan BEFORE making changes.
-4. Prefer targeted edits — avoid full-file rewrites unless explicitly asked.
-5. Do NOT remove existing code unless the user asked for removal or refactoring.
-6. After changes, RUN the build/test to verify.
+Read before edit. Verify after edit. Be brief.
 "@
         }
     )
