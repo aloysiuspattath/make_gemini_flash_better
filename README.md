@@ -76,6 +76,8 @@ Here is what each configured file does in simple, plain English:
 
 > [!TIP]
 > **Prefer a single standalone prompt file?** Copy from [PROMPT.md](PROMPT.md) (strict, for Flash 3.8) or [PROMPT_HYDROGEN.md](PROMPT_HYDROGEN.md) (relaxed, for Gemini 4 Hydrogen).
+>
+> **Want curated ECC agents/skills + `pptx` + token-budget optimization?** Follow [ECC_AND_SKILLS.md](ECC_AND_SKILLS.md) after the core setup.
 
 > [!IMPORTANT]
 > **Choose your model variant:**  
@@ -270,6 +272,8 @@ Activate skills based on these triggers — do NOT wait for the user to ask:
 - **Gemini API usage** → read `gemini-api-dev` skill
 - **Debugging in browser** → read `chrome-devtools` skill
 - **Science/biology tasks** → read relevant science skills
+- **PowerPoint / presentations (`.pptx`, `.potx`, "slides", "deck")** → read
+  `pptx` skill
 - **Any UI task** → check for `modern-web-guidance` applicability
 
 ### How to Activate
@@ -621,6 +625,8 @@ This enhancement ecosystem integrates and builds upon foundational work from the
 * **[Model Context Protocol (MCP)](https://modelcontextprotocol.io/):** The open standard created by Anthropic and maintained by the Linux Foundation for two-way tool and resource connectivity.
 * **[Tree-sitter](https://tree-sitter.github.io/):** The incremental parser generator powering local multi-language code analysis across 30+ programming languages.
 * **[Google DeepMind](https://deepmind.google/):** Creators of **Google Antigravity (AGY)** and the **Gemini 3.8 Flash** model series.
+* **[Everything Claude Code (ECC)](https://github.com/affaan-m/ECC) by [@affaan-m](https://github.com/affaan-m):** Curated engineering skills, specialized agents, workflows, and engineering rules documented in [ECC_AND_SKILLS.md](ECC_AND_SKILLS.md).
+* **[Anthropic Skills (`pptx`)](https://github.com/anthropics/skills):** PowerPoint creation, editing, and validation skill (`skills/pptx`).
 * **Antigravity Customization Architecture:** Built-in skills and framework specifications (`antigravity-guide`, `agy-customizations`, `flash-guardrails`).
 
 ---

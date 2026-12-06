@@ -192,6 +192,8 @@ Activate skills based on these triggers — do NOT wait for the user to ask:
 - **Gemini API usage** → read `gemini-api-dev` skill
 - **Debugging in browser** → read `chrome-devtools` skill
 - **Science/biology tasks** → read relevant science skills
+- **PowerPoint / presentations (`.pptx`, `.potx`, "slides", "deck")** → read
+  `pptx` skill
 - **Any UI task** → check for `modern-web-guidance` applicability
 
 ### How to Activate
